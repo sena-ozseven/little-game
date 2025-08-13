@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serap's World</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Karşılama Ekranı -->
+    <div id="welcome-screen">
+        <p id="welcome-text"></p>
+    </div>
+
+    <!-- Müzik Çalar (Sol Üst) -->
+    <div id="music-player" class="hidden">
+        <div id="song-title">Yükleniyor...</div>
+        <div id="controls">
+            <button id="prev-btn">&lt;&lt;</button>
+            <button id="play-pause-btn">&gt;</button>
+            <button id="next-btn">&gt;&gt;</button>
+        </div>
+    </div>
+
+    <!-- Video Kontrolcüsü (YENİ - Sağ Üst) -->
+    <div id="video-controls" class="hidden">
+        <button id="video-play-pause-btn">&gt;</button>
+    </div>
+
+    <!-- Ana Oyun Alanı -->
+    <div id="game-container" class="hidden">
+        <!-- GÜNCELLENDİ: "autoplay" özelliği kaldırıldı -->
+        <video muted loop playsinline id="bg-video"></video> 
+        <img src="assets/images/serap.png" id="player" alt="Oyuncu Karakter">
+        <button id="next-scene-btn" class="hidden">next ></button>
+    </div>
+
+    <!-- Ses Dosyaları -->
+    <audio id="music-audio"></audio>
+    <audio id="typing-sound" src="assets/audio/typing-sound.mp3"></audio>
+
+    <!-- Ana Script Dosyası -->
+    <script src="script.js"></script>
+</body>
+</html>
